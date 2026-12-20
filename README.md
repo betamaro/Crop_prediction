@@ -4,7 +4,7 @@ A machine-learning web app: enter soil and weather values (N, P, K, temperature,
 
 Course project for CIS-315 Introduction to Artificial Intelligence (final project, solo submission).
 
-**Author:** [FILL: full name], roll number [FILL: roll number]
+**Author:**  MARIA QASIM
 
 ![App screenshot](docs/app_screenshot.png)
 <!-- [FILL: create a folder called docs, save one app screenshot there as app_screenshot.png, or delete the line above] -->
