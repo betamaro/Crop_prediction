@@ -1,0 +1,9 @@
+check,result_before,result_after
+rows,6596,6580
+crops,51,49
+empty cells (all columns),0,0
+duplicate rows,0,0
+rows with impossible values,0,0
+rows unusual for their crop (1.5 x IQR rule),686,682
+fewest rows for one crop,7,11
+most rows for one crop,461,461

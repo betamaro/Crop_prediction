@@ -1,0 +1,16 @@
+{
+  "best_model": "My MLP: v5 new learning rate",
+  "trained_on": "2026-12-18",
+  "scikit_learn_version": "1.6.1",
+  "rows": 6580,
+  "features": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "my_version": "My MLP: v5 new learning rate"
+}
